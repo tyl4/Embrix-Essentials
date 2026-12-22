@@ -4,7 +4,7 @@
 
 ### ⚡ One script. Every runtime your games and apps expect.
 
-[![Version](https://img.shields.io/badge/version-1.0-D66EAC?style=for-the-badge)](https://github.com/tyl4/Embrix-Essentials/releases)
+[![Version](https://img.shields.io/badge/version-1.0-D66EAC?style=for-the-badge)](https://github.com/tyl4/Embrix-Essentials)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-965AC8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/tyl4/Embrix-Essentials)
 [![Price](https://img.shields.io/badge/price-FREE-86E2AA?style=for-the-badge)](https://github.com/tyl4/Embrix-Essentials)
 [![Shell](https://img.shields.io/badge/batch-script-F4B6C8?style=for-the-badge&logo=gnubash&logoColor=white)](https://github.com/tyl4/Embrix-Essentials)
@@ -12,7 +12,7 @@
 
 <br/>
 
-<a href="https://github.com/tyl4/Embrix-Essentials/releases/download/download/Embrix_Essentials.bat">
+<a href="https://github.com/tyl4/Embrix-Essentials/raw/main/Embrix_Essentials.bat">
   <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20EMBRIX%20ESSENTIALS-D66EAC?style=for-the-badge&logoColor=white" height="48" alt="Download"/>
 </a>
 
